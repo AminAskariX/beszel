@@ -1573,7 +1573,7 @@ msgstr "باز کردن منو"
 
 #: src/components/network-monitors-table/monitor-dialog.tsx
 msgid "Optional. Defaults to the agent's system resolver."
-msgstr "اختیاری. به‌طور پیش‌فرض از resolver سیستم عامل استفاده می‌شود."
+msgstr "اختیاری. به‌طور پیش‌فرض از حل‌کننده DNS سیستمِ عامل پایش استفاده می‌شود."
 
 #: src/components/login/auth-form.tsx
 msgid "Or continue with"
@@ -1600,7 +1600,7 @@ msgstr "به‌روزرسانی بسته‌ها"
 
 #: src/components/routes/system/charts/monitors-charts.tsx
 msgid "Packet loss (%)"
-msgstr "افت بسته‌ها (%)"
+msgstr "درصد از دست رفتن بسته‌ها (%)"
 
 #: src/components/command-palette.tsx
 #: src/components/command-palette.tsx
@@ -1626,7 +1626,7 @@ msgstr "رمز عبور"
 
 #: src/components/login/auth-form.tsx
 msgid "Password must be at least 8 characters."
-msgstr "رمز عبور باید حداقل ۸ کاراکتر باشد."
+msgstr "رمز عبور باید حداقل ۸ نویسه داشته باشد."
 
 #: src/components/login/auth-form.tsx
 msgid "Password must be at most 71 characters."
@@ -1656,15 +1656,15 @@ msgstr "توقف"
 
 #: src/components/systems-table/systems-table-columns.tsx
 msgid "Paused"
-msgstr "مکث شده"
+msgstr "متوقف‌شده"
 
 #: src/components/systems-table/systems-table.tsx
 msgid "Paused ({pausedSystemsLength})"
-msgstr "مکث شده ({pausedSystemsLength})"
+msgstr "متوقف‌شده ({pausedSystemsLength})"
 
 #: src/components/routes/settings/heartbeat.tsx
 msgid "Payload format"
-msgstr "فرمت پی‌لود"
+msgstr "قالب داده ارسالی"
 
 #: src/components/routes/system/cpu-sheet.tsx
 #: src/components/routes/system/cpu-sheet.tsx
@@ -1730,11 +1730,11 @@ msgstr "لطفاً کمی صبر کنید و دوباره تلاش کنید."
 
 #: src/components/routes/system/storage-pools-table.tsx
 msgid "Pool Health"
-msgstr "سلامت استخر"
+msgstr "سلامت مخزن ذخیره‌سازی"
 
 #: src/components/routes/system/charts/storage-pool-charts.tsx
 msgid "Pool Usage"
-msgstr "استفاده از استخر"
+msgstr "میزان استفاده از مخزن ذخیره‌سازی"
 
 #: src/components/add-system.tsx
 #: src/components/network-monitors-table/monitor-dialog.tsx
@@ -1787,7 +1787,7 @@ msgstr "عمق صف"
 #: src/components/routes/settings/quiet-hours.tsx
 #: src/components/routes/settings/quiet-hours.tsx
 msgid "Quiet Hours"
-msgstr "ساعات آرام"
+msgstr "ساعات سکوت اعلان‌ها"
 
 #: src/components/routes/system/raw-capacity-label.tsx
 #: src/components/routes/system/storage-pools-table.tsx
@@ -1798,7 +1798,7 @@ msgstr "خام"
 
 #: src/components/routes/system/charts/storage-pool-charts.tsx
 msgid "Raw usage of storage pool {displayName}"
-msgstr "استفاده خام از استخر ذخیره‌سازی {displayName}"
+msgstr "مصرف خام مخزن ذخیره‌سازی {displayName}"
 
 #. Disk read
 #. Disk read
@@ -1834,7 +1834,7 @@ msgstr "روابط"
 
 #: src/components/login/login.tsx
 msgid "Request a one-time password"
-msgstr "درخواست رمز عبور یک‌بار مصرف"
+msgstr "درخواست رمز عبور یک‌بارمصرف"
 
 #: src/components/login/otp-forms.tsx
 msgid "Request OTP"
@@ -1856,7 +1856,7 @@ msgstr "بازنشانی رمز عبور"
 #: src/components/alerts-history-columns.tsx
 #: src/components/routes/settings/alerts-history-data-table.tsx
 msgid "Resolved"
-msgstr "حل شده"
+msgstr "رفع‌شده"
 
 #: src/components/network-monitors-table/network-monitors-columns.tsx
 #: src/components/network-monitors-table/network-monitors-columns.tsx
@@ -1867,7 +1867,7 @@ msgstr "پاسخ"
 
 #: src/components/network-monitors-table/network-monitors-table.tsx
 msgid "Response time monitoring from agents."
-msgstr "پایش زمان پاسخ از ایجنت‌ها."
+msgstr "پایش زمان پاسخ از طریق عامل‌ها."
 
 #: src/components/systemd-table/systemd-table.tsx
 msgid "Restarts"
@@ -1897,7 +1897,7 @@ msgstr "ریشه"
 
 #: src/components/routes/settings/tokens-fingerprints.tsx
 msgid "Rotate token"
-msgstr "چرخش توکن"
+msgstr "تعویض توکن"
 
 #: src/components/ui/data-table-pagination.tsx
 msgid "Rows per page"
@@ -1913,7 +1913,7 @@ msgstr "جزئیات S.M.A.R.T"
 
 #: src/components/routes/system/smart-table.tsx
 msgid "S.M.A.R.T. Self-Test"
-msgstr "تست خود S.M.A.R.T"
+msgstr "خودآزمایی S.M.A.R.T."
 
 #: src/components/network-monitors-table/monitor-dialog.tsx
 msgid "Save {foo}"
@@ -1942,27 +1942,27 @@ msgstr "برنامه‌ریزی"
 
 #: src/components/routes/settings/quiet-hours.tsx
 msgid "Schedule quiet hours where notifications will not be sent, such as during maintenance periods."
-msgstr "برنامه‌ریزی ساعات آرام که در آن اعلان‌ها ارسال نخواهند شد، مانند در طول دوره‌های تعمیر و نگهداری."
+msgstr "ساعات سکوت اعلان‌ها را زمان‌بندی کنید؛ برای مثال، هنگام تعمیر و نگهداری."
 
 #: src/components/routes/settings/quiet-hours.tsx
 msgid "Schedule quiet hours where notifications will not be sent."
-msgstr "برنامه‌ریزی ساعات آرام که در آن اعلان‌ها ارسال نخواهند شد."
+msgstr "زمان‌بندی ساعات سکوت برای جلوگیری از ارسال اعلان‌ها."
 
 #: src/components/navbar.tsx
 msgid "Search"
-msgstr "جستجو"
+msgstr "جست‌وجو"
 
 #: src/components/command-palette.tsx
 msgid "Search for systems or settings..."
-msgstr "جستجو برای سیستم‌ها یا تنظیمات..."
+msgstr "جست‌وجوی سیستم‌ها یا تنظیمات..."
 
 #: src/components/network-monitors-table/monitor-dialog.tsx
 msgid "Search systems"
-msgstr "جستجوی سیستم‌ها"
+msgstr "جست‌وجوی سیستم‌ها"
 
 #: src/components/network-monitors-table/monitor-dialog.tsx
 msgid "Search targets"
-msgstr "جستجوی اهداف"
+msgstr "جست‌وجوی اهداف"
 
 #: src/components/routes/settings/heartbeat.tsx
 msgid "Seconds between pings (default: 60)"
@@ -2042,7 +2042,7 @@ msgstr "سرویس‌ها"
 
 #: src/components/routes/settings/general.tsx
 msgid "Set percentage thresholds for meter colors."
-msgstr "آستانه های درصدی را برای رنگ های متر تنظیم کنید."
+msgstr "آستانه‌های درصدی رنگ نشانگرها را تنظیم کنید."
 
 #: src/components/routes/settings/heartbeat.tsx
 msgid "Set the following environment variables on your Beszel hub to enable heartbeat monitoring:"
@@ -2064,7 +2064,7 @@ msgstr "تنظیمات ذخیره شد"
 #: src/components/logs-display.tsx
 #: src/components/logs-display.tsx
 msgid "Show timestamps"
-msgstr "نمایش مهر زمانی"
+msgstr "نمایش زمان ثبت"
 
 #: src/components/login/auth-form.tsx
 msgid "Sign in"
@@ -2147,7 +2147,7 @@ msgstr "میانگین بار سیستم در طول زمان"
 
 #: src/components/systemd-table/systemd-table.tsx
 msgid "Systemd Services"
-msgstr "خدمات Systemd"
+msgstr "سرویس‌های systemd"
 
 #: src/components/navbar.tsx
 #: src/components/network-monitors-table/monitor-dialog.tsx
@@ -2220,7 +2220,7 @@ msgstr "وضعیت کلی زمانی <0>ok</0> است که همه سیستم‌�
 
 #: src/components/login/forgot-pass-form.tsx
 msgid "Then log into the backend and reset your user account password in the users table."
-msgstr "سپس وارد بخش پشتیبان شوید و رمز عبور حساب کاربری خود را در جدول کاربران بازنشانی کنید."
+msgstr "سپس وارد بخش مدیریت بک‌اند شوید و رمز عبور حساب خود را در جدول کاربران بازنشانی کنید."
 
 #: src/components/system-actions-button.tsx
 msgid "This action cannot be undone. This will permanently delete all current records for {name} from the database."
@@ -2237,11 +2237,11 @@ msgstr "توان عملیاتی {extraFsName}"
 
 #: src/components/routes/system/charts/storage-pool-charts.tsx
 msgid "Throughput of storage pool {displayName}"
-msgstr "توان عملیاتی استخر ذخیره‌سازی {displayName}"
+msgstr "توان عملیاتی مخزن ذخیره‌سازی {displayName}"
 
 #: src/components/routes/settings/general.tsx
 msgid "Time format"
-msgstr "فرمت زمان"
+msgstr "قالب زمان"
 
 #: src/components/routes/settings/notifications.tsx
 msgid "To email(s)"
@@ -2265,15 +2265,15 @@ msgstr "توکن پنهان است"
 #: src/components/routes/settings/layout.tsx
 #: src/components/routes/settings/tokens-fingerprints.tsx
 msgid "Tokens & Fingerprints"
-msgstr "توکن‌ها و اثرات انگشت"
+msgstr "توکن‌ها و اثرانگشت‌ها"
 
 #: src/components/routes/settings/tokens-fingerprints.tsx
 msgid "Tokens allow agents to connect and register. Fingerprints are stable identifiers unique to each system, set on first connection."
-msgstr "توکن‌ها به عامل‌ها اجازه اتصال و ثبت‌نام می‌دهند. اثرات انگشت شناسه‌های پایدار منحصر به فرد هر سیستم هستند که در اولین اتصال تنظیم می‌شوند."
+msgstr "توکن‌ها امکان اتصال و ثبت عامل‌ها را فراهم می‌کنند. اثرانگشت‌ها شناسه‌های ثابت و منحصربه‌فرد هر سیستم هستند که هنگام نخستین اتصال تعیین می‌شوند."
 
 #: src/components/routes/settings/tokens-fingerprints.tsx
 msgid "Tokens and fingerprints are used to authenticate WebSocket connections to the hub."
-msgstr "توکن‌ها و اثرات انگشت برای احراز هویت اتصالات WebSocket به هاب استفاده می‌شوند."
+msgstr "توکن‌ها و اثرانگشت‌ها برای احراز هویت اتصال‌های WebSocket به هاب استفاده می‌شوند."
 
 #: src/components/login/auth-form.tsx
 msgid "Too many login attempts"
@@ -2346,7 +2346,7 @@ msgstr "زمانی که شارژ باتری زیر آستانه قرار می‌
 
 #: src/lib/alerts.ts
 msgid "Triggers when combined up/down exceeds a threshold"
-msgstr "هنگامی که مجموع بالا/پایین از یک آستانه فراتر رود، فعال می‌شود"
+msgstr "هنگامی فعال می‌شود که مجموع ترافیک ارسال و دریافت از آستانه فراتر رود"
 
 #: src/lib/alerts.ts
 msgid "Triggers when CPU I/O wait exceeds a threshold"
@@ -2374,7 +2374,7 @@ msgstr "زمانی فعال می‌شود که افت یک‌ساعته از آ�
 
 #: src/lib/alerts.ts
 msgid "Triggers when status switches between up and down"
-msgstr "هنگامی که وضعیت بین بالا و پایین تغییر می‌کند، فعال می‌شود"
+msgstr "هنگامی فعال می‌شود که وضعیت بین متصل و قطع تغییر کند"
 
 #: src/lib/alerts.ts
 msgid "Triggers when usage of any disk exceeds a threshold"
@@ -2462,7 +2462,7 @@ msgstr "آپلود"
 #: src/components/routes/system/info-bar.tsx
 #: src/components/systems-table/systems-table-columns.tsx
 msgid "Uptime"
-msgstr "آپتایم"
+msgstr "مدت کارکرد"
 
 #: src/components/routes/system/charts/disk-charts.tsx
 #: src/components/routes/system/charts/disk-charts.tsx
@@ -2476,7 +2476,7 @@ msgstr "میزان استفاده"
 
 #: src/components/routes/system/charts/storage-pool-charts.tsx
 msgid "Usage of storage pool {displayName}"
-msgstr "استفاده از استخر ذخیره‌سازی {displayName}"
+msgstr "میزان استفاده از مخزن ذخیره‌سازی {displayName}"
 
 #: src/components/network-monitors-table/monitor-dialog.tsx
 msgid "Use for self-signed certificates."
@@ -2498,7 +2498,7 @@ msgstr "کاربران"
 #: src/components/routes/system/charts/disk-charts.tsx
 msgctxt "Disk I/O utilization"
 msgid "Utilization"
-msgstr "بهره‌وری"
+msgstr "میزان استفاده"
 
 #: src/components/alerts-history-columns.tsx
 msgid "Value"
@@ -2552,7 +2552,7 @@ msgstr "هشدار (%)"
 
 #: src/components/routes/settings/general.tsx
 msgid "Warning thresholds"
-msgstr "آستانه های هشدار"
+msgstr "آستانه‌های هشدار"
 
 #: src/components/routes/settings/notifications.tsx
 msgid "Webhook / Push notifications"
@@ -2560,7 +2560,7 @@ msgstr "اعلان‌های Webhook / Push"
 
 #: src/components/routes/settings/tokens-fingerprints.tsx
 msgid "When enabled, this token allows agents to self-register without prior system creation."
-msgstr "هنگامی که فعال باشد، این توکن به عوامل اجازه می‌دهد بدون ایجاد سیستم قبلی، خود را ثبت کنند."
+msgstr "با فعال کردن این توکن، عامل‌ها می‌توانند بدون ایجاد قبلی سیستم، خودکار ثبت شوند."
 
 #: src/components/routes/settings/heartbeat.tsx
 msgid "When using POST, each heartbeat includes a JSON payload with system status summary, list of down systems, and triggered alerts."

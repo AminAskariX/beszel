@@ -158,7 +158,7 @@ msgstr "هشدارهای فعال"
 
 #: src/components/systemd-table/systemd-table.tsx
 msgid "Active state"
-msgstr "وضعیت فعال"
+msgstr "وضعیت فعالیت"
 
 #: src/components/network-monitors-table/monitor-dialog.tsx
 msgid "Add"
@@ -208,7 +208,7 @@ msgstr "پس از تنظیم متغیرهای محیطی، هاب Beszel را د
 
 #: src/components/systems-table/systems-table-columns.tsx
 msgid "Agent"
-msgstr "عامل"
+msgstr "عامل پایش"
 
 #: src/components/command-palette.tsx
 #: src/components/routes/settings/alerts-history-data-table.tsx
@@ -268,7 +268,7 @@ msgstr "میانگین"
 
 #: src/components/routes/system/charts/cpu-charts.tsx
 msgid "Average CPU utilization of containers"
-msgstr "میانگین استفاده از CPU کانتینرها"
+msgstr "میانگین مصرف پردازنده کانتینرها"
 
 #: src/components/alerts/alerts-sheet.tsx
 msgid "Average drops below <0>{value}{unitLabel}</0>"
@@ -297,7 +297,7 @@ msgstr "میانگین زمان پاسخ"
 
 #: src/components/routes/system/charts/cpu-charts.tsx
 msgid "Average system-wide CPU utilization"
-msgstr "میانگین استفاده از CPU در کل سیستم"
+msgstr "میانگین مصرف پردازنده در کل سیستم"
 
 #. placeholder {0}: gpu.n
 #: src/components/routes/system/charts/gpu-charts.tsx
@@ -367,7 +367,7 @@ msgstr "بِزل از <0>Shoutrrr</0> برای ادغام با سرویس‌ها
 
 #: src/components/add-system.tsx
 msgid "Binary"
-msgstr "دودویی"
+msgstr "فایل اجرایی"
 
 #: src/components/routes/settings/general.tsx
 #: src/components/routes/settings/general.tsx
@@ -1020,7 +1020,7 @@ msgstr "احراز هویت ناموفق بود"
 
 #: src/components/network-monitors-table/network-monitors-table.tsx
 msgid "Failed to delete monitors."
-msgstr "حذف مانیتورها ناموفق بود."
+msgstr "حذف پایشگرها ناموفق بود."
 
 #: src/components/systemd-table/systemd-table.tsx
 #: src/components/systemd-table/systemd-table.tsx
@@ -1051,7 +1051,7 @@ msgstr "به‌روزرسانی هشدار ناموفق بود"
 
 #: src/components/network-monitors-table/network-monitors-table.tsx
 msgid "Failed to update monitors."
-msgstr "به‌روزرسانی مانیتورها ناموفق بود."
+msgstr "به‌روزرسانی پایشگرها ناموفق بود."
 
 #. placeholder {0}: statusTotals[ServiceStatus.Failed]
 #: src/components/systemd-table/systemd-table.tsx
@@ -1326,12 +1326,12 @@ msgstr "به دنبال جایی برای ایجاد هشدار هستید؟ ر�
 #: src/components/routes/system/charts/monitors-charts.tsx
 msgctxt "Packet loss"
 msgid "Loss"
-msgstr "افت"
+msgstr "از دست رفتن بسته‌ها"
 
 #: src/components/network-monitors-table/network-monitors-columns.tsx
 #: src/components/network-monitors-table/network-monitors-columns.tsx
 msgid "Loss 1h"
-msgstr "افت ۱ ساعت"
+msgstr "از دست رفتن بسته‌ها در ۱ ساعت"
 
 #: src/components/systemd-table/systemd-table.tsx
 msgid "Main PID"
@@ -1406,11 +1406,11 @@ msgstr "مدل"
 #: src/components/network-monitors-table/monitor-dialog.tsx
 #: src/components/network-monitors-table/monitor-dialog.tsx
 msgid "Monitor"
-msgstr "مانیتور"
+msgstr "پایشگر"
 
 #: src/components/network-monitors-table/monitor-dialog.tsx
 msgid "Monitors created"
-msgstr "مانیتورها ایجاد شدند"
+msgstr "پایشگرها ایجاد شدند"
 
 #: src/components/routes/system/storage-pools-table.tsx
 msgid "Mountpoint"
@@ -1436,7 +1436,7 @@ msgstr "شبکه"
 #: src/components/network-monitors-table/monitor-dialog.tsx
 #: src/components/network-monitors-table/monitor-dialog.tsx
 msgid "Network Monitor"
-msgstr "مانیتور شبکه"
+msgstr "پایشگر شبکه"
 
 #: src/lib/alerts.ts
 msgid "Network Monitor Loss"
@@ -1450,7 +1450,7 @@ msgstr "نرخ از دست رفتن بسته‌ها در پایش شبکه"
 #: src/components/network-monitors-table/network-monitors-table.tsx
 #: src/components/routes/monitors.tsx
 msgid "Network Monitors"
-msgstr "مانیتورهای شبکه"
+msgstr "پایشگرهای شبکه"
 
 #: src/components/routes/system/charts/network-charts.tsx
 msgid "Network traffic of containers"
@@ -1546,11 +1546,11 @@ msgstr "یک یا چند کانتینر در وضعیت ناسالم هستند"
 #. placeholder {0}: alert.value
 #: src/components/active-alerts.tsx
 msgid "One or more monitors exceed {0}% loss"
-msgstr "یک یا چند مانیتور از افت {0}% فراتر رفته‌اند"
+msgstr "نرخ از دست رفتن بسته‌ها در یک یا چند پایشگر از {0}% بیشتر شده است"
 
 #: src/lib/alerts.ts
 msgid "One or more services are in a failed state"
-msgstr "یک یا چند سرویس در وضعیت ناموفق هستند"
+msgstr "یک یا چند سرویس دچار خطا شده‌اند"
 
 #: src/components/routes/settings/quiet-hours.tsx
 #: src/components/routes/settings/quiet-hours.tsx
@@ -2017,7 +2017,7 @@ msgstr "یک پینگ ضربان قلب تکی ارسال کنید تا از ک�
 
 #: src/components/routes/settings/heartbeat.tsx
 msgid "Send periodic outbound pings to an external monitoring service so you can monitor Beszel without exposing it to the internet."
-msgstr "پینگ‌های خروجی دوره‌ای را به یک سرویس نظارتی خارجی ارسال کنید تا بتوانید Beszel را بدون قرار دادن آن در معرض اینترنت نظارت کنید."
+msgstr "در بازه‌های منظم به یک سرویس پایش خارجی پینگ ارسال کنید تا بدون دسترسی مستقیم از اینترنت، وضعیت Beszel را پایش کنید."
 
 #: src/components/routes/settings/heartbeat.tsx
 msgid "Send test heartbeat"
@@ -2177,7 +2177,7 @@ msgstr "هدف"
 #: src/components/network-monitors-table/monitor-dialog.tsx
 #: src/components/network-monitors-table/monitor-dialog.tsx
 msgid "target[,protocol[,port[,interval[,server]]]]"
-msgstr ""
+msgstr "target[,protocol[,port[,interval[,server]]]]"
 
 #: src/components/systemd-table/systemd-table.tsx
 msgid "Tasks"
@@ -2338,7 +2338,7 @@ msgstr "هنگامی که هر حسگری از یک آستانه فراتر رو
 
 #: src/lib/alerts.ts
 msgid "Triggers when any systemd service enters the failed state"
-msgstr "هنگامی فعال می‌شود که هر سرویس systemd وارد وضعیت ناموفق شود"
+msgstr "هنگامی فعال می‌شود که یکی از سرویس‌های systemd دچار خطا شود"
 
 #: src/lib/alerts.ts
 msgid "Triggers when battery charge drops below a threshold"
@@ -2370,7 +2370,7 @@ msgstr "هنگامی که میزان استفاده از حافظه از یک آ
 
 #: src/lib/alerts.ts
 msgid "Triggers when one hour loss exceeds a threshold"
-msgstr "زمانی فعال می‌شود که افت یک‌ساعته از آستانه بیشتر شود"
+msgstr "هنگامی فعال می‌شود که نرخ از دست رفتن بسته‌ها در یک ساعت از آستانه فراتر رود"
 
 #: src/lib/alerts.ts
 msgid "Triggers when status switches between up and down"
@@ -2488,7 +2488,7 @@ msgstr "برای گواهی‌های خودامضا استفاده کنید."
 #: src/components/routes/system/storage-pools-table.tsx
 #: src/components/routes/system/storage-pools-table.tsx
 msgid "Used"
-msgstr "استفاده شده"
+msgstr "استفاده‌شده"
 
 #: src/components/command-palette.tsx
 #: src/components/navbar.tsx

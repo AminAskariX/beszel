@@ -108,7 +108,7 @@ msgstr "۱ دقیقه"
 
 #: src/lib/utils.ts
 msgid "1 minute"
-msgstr "1 دقیقه"
+msgstr "۱ دقیقه"
 
 #: src/lib/utils.ts
 msgid "1 week"
@@ -154,7 +154,7 @@ msgstr "فعال"
 
 #: src/components/active-alerts.tsx
 msgid "Active Alerts"
-msgstr " هشدارهای فعال"
+msgstr "هشدارهای فعال"
 
 #: src/components/systemd-table/systemd-table.tsx
 msgid "Active state"
@@ -204,7 +204,7 @@ msgstr "بعد از"
 
 #: src/components/routes/settings/heartbeat.tsx
 msgid "After setting the environment variables, restart your Beszel hub for changes to take effect."
-msgstr "پس از تنظیم متغیرهای محیطی، هاب Beszel خود را مجدداً راه اندازی کنید تا تغییرات اعمال شوند."
+msgstr "پس از تنظیم متغیرهای محیطی، هاب Beszel را دوباره راه‌اندازی کنید تا تغییرات اعمال شوند."
 
 #: src/components/systems-table/systems-table-columns.tsx
 msgid "Agent"
@@ -250,7 +250,7 @@ msgstr "آیا مطمئن هستید؟"
 
 #: src/components/copy-to-clipboard.tsx
 msgid "Automatic copy requires a secure context."
-msgstr "کپی خودکار نیاز به یک زمینه امن دارد."
+msgstr "کپی خودکار به محیط امن (HTTPS) نیاز دارد."
 
 #: src/components/routes/system/storage-pools-table.tsx
 msgctxt "Disk space available"
@@ -280,7 +280,7 @@ msgstr "میانگین از <0>{value}{unitLabel}</0> بیشتر می‌شود"
 
 #: src/components/routes/system/disk-io-sheet.tsx
 msgid "Average number of I/O operations waiting to be serviced"
-msgstr "میانگین تعداد عملیات ورودی/خروجی در انتظار سرویس"
+msgstr "میانگین تعداد عملیات ورودی/خروجی در انتظار پردازش"
 
 #: src/components/routes/system/charts/gpu-charts.tsx
 msgid "Average power consumption of GPUs"
@@ -289,7 +289,7 @@ msgstr "میانگین مصرف برق پردازنده‌های گرافیکی"
 #: src/components/routes/system/disk-io-sheet.tsx
 msgctxt "Disk I/O average operation time (iostat await)"
 msgid "Average queue to completion time per operation"
-msgstr "میانگین زمان صف تا تکمیل به ازای هر عملیات"
+msgstr "میانگین زمان هر عملیات از ورود به صف تا تکمیل"
 
 #: src/components/routes/system/charts/monitors-charts.tsx
 msgid "Average response time"
@@ -398,15 +398,15 @@ msgstr "حافظه پنهان / بافرها"
 
 #: src/components/systemd-table/systemd-table.tsx
 msgid "Can reload"
-msgstr "می‌تواند بارگذاری مجدد شود"
+msgstr "قابل بارگذاری مجدد"
 
 #: src/components/systemd-table/systemd-table.tsx
 msgid "Can start"
-msgstr "می‌تواند شروع شود"
+msgstr "قابل راه‌اندازی"
 
 #: src/components/systemd-table/systemd-table.tsx
 msgid "Can stop"
-msgstr "می‌تواند متوقف شود"
+msgstr "قابل توقف"
 
 #: src/components/network-monitors-table/network-monitors-table.tsx
 #: src/components/routes/settings/alerts-history-data-table.tsx
@@ -443,11 +443,11 @@ msgstr "انقضای گواهی"
 
 #: src/components/network-monitors-table/network-monitors-table.tsx
 msgid "Certificate expired {expires}"
-msgstr "گواهی منقضی شد {expires}"
+msgstr "گواهی در {expires} منقضی شد"
 
 #: src/components/network-monitors-table/network-monitors-table.tsx
 msgid "Certificate expires {expires}"
-msgstr "گواهی منقضی می‌شود {expires}"
+msgstr "گواهی در {expires} منقضی می‌شود"
 
 #. Version change
 #: src/components/routes/system/package-updates-table.tsx
@@ -481,7 +481,7 @@ msgstr "عرض نمودار"
 
 #: src/components/login/forgot-pass-form.tsx
 msgid "Check {email} for a reset link."
-msgstr "ایمیل {email} خود را برای لینک بازنشانی بررسی کنید."
+msgstr "برای دریافت پیوند بازنشانی، ایمیل {email} را بررسی کنید."
 
 #: src/components/routes/settings/layout.tsx
 msgid "Check logs for more details."
@@ -498,11 +498,11 @@ msgstr "سرویس اطلاع‌رسانی خود را بررسی کنید"
 #. placeholder {0}: formatShortDate(new Date(data.checkedAt * 1000).toISOString())
 #: src/components/routes/system/package-updates-table.tsx
 msgid "Checked {0}"
-msgstr "بررسی شده {0}"
+msgstr "زمان بررسی: {0}"
 
 #: src/components/routes/system/storage-pools-table.tsx
 msgid "Checksum errors"
-msgstr "خطاهای مجموع بررسی"
+msgstr "خطاهای چک‌سام"
 
 #: src/components/containers-table/containers-table.tsx
 #: src/components/network-monitors-table/network-monitors-table.tsx
